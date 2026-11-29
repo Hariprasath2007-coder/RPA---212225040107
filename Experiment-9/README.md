@@ -78,11 +78,13 @@ End
 # OUTPUT SCREENSHOTS:
 
 ## 1. Keyboard Automation Workflow
-![Keyboard Workflow](Output/keyboard-workflow.png)
-
+| Screenshot 1 | Screenshot 2 |
+|---|---|
+| <img width="537" height="592" alt="image" src="https://github.com/user-attachments/assets/34fdc107-f3bf-4ab8-a9aa-aed479aa8cab" /> | <img width="535" height="560" alt="image" src="https://github.com/user-attachments/assets/2458a52b-1217-469e-97b1-394f4a9c9011" /> |
 ## 2. Saved Notepad File
-![Notepad Output](Output/notepad-output.png)
-
+| Screenshot 1 | Screenshot 2 |
+|---|---|
+| <img width="507" height="432" alt="image" src="https://github.com/user-attachments/assets/d3d35ed2-7c4e-47bd-b8bb-72f5728e491b" /> | <img width="535" height="322" alt="image" src="https://github.com/user-attachments/assets/5449c028-2055-4a2c-8ad5-35ba57d97bdb" /> |
 # RESULT:
 
 Thus, keyboard automation was successfully performed in Notepad using UiPath, and the text file was saved automatically.
