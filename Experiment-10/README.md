@@ -80,10 +80,10 @@ End
 # OUTPUT SCREENSHOTS:
 
 ## 1. Email Automation Workflow
-![Email Workflow](Output/email-workflow.png)
+<img width="441" height="502" alt="image" src="https://github.com/user-attachments/assets/a697d5ae-4e06-488b-b917-1e8d0c6c0781" />
 
 ## 2. Received Email in Gmail
-![Email Output](Output/email-output.png)
+<img width="752" height="522" alt="image" src="https://github.com/user-attachments/assets/47845dbb-0e5d-4d21-be6c-0326805fcf79" /> 
 
 # RESULT:
 
