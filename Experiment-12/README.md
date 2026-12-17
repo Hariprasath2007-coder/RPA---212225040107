@@ -1,6 +1,5 @@
 # EXPERIMENT 12 : AUTOMATE AN UNATTENDED ROBOT USING ORCHESTRATOR
-## NAME : Hari Prasath E
-## REG NO : 212225040107
+
 
 ## AIM:
 
@@ -84,13 +83,16 @@ End
 # OUTPUT SCREENSHOTS:
 
 ## 1. Published Process in Orchestrator
-![Published Process](Output/published-process.png)
+
+<img width="510" height="281" alt="image" src="https://github.com/user-attachments/assets/a575cfd8-5fad-401c-9c9a-3bf35c380968" />
 
 ## 2. Robot and Schedule Configuration
-![Robot Schedule](Output/robot-schedule.png)
+
+<img width="362" height="201" alt="image" src="https://github.com/user-attachments/assets/eee6a92f-ae88-40eb-96c0-bca558c7b544" />
 
 ## 3. Execution Status
-![Execution Status](Output/execution-status.png)
+
+<img width="377" height="253" alt="image" src="https://github.com/user-attachments/assets/1fadba13-4d7c-4a49-9687-79f267d6b84c" />
 
 # RESULT:
 
