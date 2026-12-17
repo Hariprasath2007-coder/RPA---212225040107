@@ -1,6 +1,5 @@
 # EXPERIMENT 14 : CAPSTONE PROJECT - AUTOMATED STUDENT REPORT GENERATION
-## NAME : Hari Prasath E
-## REG NO : 212225040107
+
 
 ## AIM:
 
@@ -82,13 +81,16 @@ End
 # OUTPUT SCREENSHOTS:
 
 ## 1. Student Report Automation Workflow
-![Student Report Workflow](Output/student-report-workflow.png)
+<img width="550" height="331" alt="image" src="https://github.com/user-attachments/assets/03741bbe-762f-403f-be3b-0e178087e103" />
+
 
 ## 2. Input Student Data
-![Student Input](Output/student-input.png)
+<img width="558" height="160" alt="image" src="https://github.com/user-attachments/assets/1c617578-6eec-49a2-b5f1-f58ab4d3c79b" />
+
 
 ## 3. Generated Student Report
-![Student Report Output](Output/student-report-output.png)
+<img width="380" height="110" alt="image" src="https://github.com/user-attachments/assets/8799cdc7-4707-4d8f-9dbe-9db55f3c5238" />
+
 
 # RESULT:
 
