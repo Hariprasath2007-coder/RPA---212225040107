@@ -1,81 +1,124 @@
-# EXPERIMENT 11 : API INTEGRATION AND DATA PROCESSING
-## NAME : Hari Prasath E
-## REG NO : 212225040107
+# EXPERIMENT 11: API INTEGRATION AND DATA PROCESSING
+
 
 ## AIM:
 
-To call a REST API, process the JSON response and write the extracted data into a database using UiPath.
+To call a REST API using UiPath, process the JSON response, extract weather information such as temperature and humidity, and store the processed data in a database.
 
 ## SOFTWARE REQUIRED:
 
-- UiPath Studio
-- Internet Connection
-- UiPath.WebAPI.Activities Package
-- SQL Server or another supported database
-- Weather API Access
+* UiPath Studio
+* Internet Connection
+* OpenWeatherMap API Account
+* UiPath.WebAPI.Activities Package
+* UiPath.Database.Activities Package
+* SQL Server Management Studio (SSMS)
 
 ## ALGORITHM:
 
 ### Step 1:
+
 Launch UiPath Studio and create a new Process named `APIIntegration`.
 
 ### Step 2:
-Open Manage Packages and install the UiPath.WebAPI.Activities package.
+
+Open Manage Packages and install the following packages:
+
+* UiPath.WebAPI.Activities
+* UiPath.Database.Activities
 
 ### Step 3:
+
 Open Main.xaml and add the HTTP Request activity.
 
 ### Step 4:
-Set the HTTP method to GET and provide the Weather API endpoint.
+
+Configure the HTTP Request activity with the following details:
+
+* Method: GET
+* URL: OpenWeatherMap API URL
+* API Key: Your valid API key
 
 ### Step 5:
-Use the Deserialize JSON activity to process the response content.
+
+Store the HTTP response in a String variable named `response`.
 
 ### Step 6:
-Extract the required weather information, such as temperature and humidity, using JSON expressions.
+
+Add the Deserialize JSON activity and convert the API response into a JSON object named `jsonObj`.
 
 ### Step 7:
-Add the database Insert activity and configure the database connection.
+
+Use Assign activities to extract the weather information:
+
+**Temperature:**
+
+```vb
+CDbl(jsonObj("main")("temp").ToString) - 273.15
+```
+
+**Humidity:**
+
+```vb
+CInt(jsonObj("main")("humidity").ToString)
+```
 
 ### Step 8:
-Insert the extracted weather data into the database.
+
+Create a database named `WeatherDB` in SQL Server and create a table named `WeatherData`.
 
 ### Step 9:
-Save and run the workflow.
+
+Use the Connect to Database activity to establish a connection with SQL Server.
+
+### Step 10:
+
+Use the Execute Non Query activity to insert the extracted temperature and humidity values into the database.
+
+### Step 11:
+
+Save and run the workflow to retrieve weather information and store it in the database.
 
 ## PROCEDURE:
 
 1. Open UiPath Studio and create a new Process named `APIIntegration`.
-2. Open Manage Packages and install UiPath.WebAPI.Activities.
-3. Add the HTTP Request activity to Main.xaml.
-4. Set the method to GET.
-5. Enter the Weather API endpoint with the required API key.
-6. Add the Deserialize JSON activity and provide the HTTP response content.
-7. Extract temperature and humidity from the JSON response.
-8. Add the database Insert activity.
-9. Configure the database connection string.
-10. Insert the extracted weather information into the database.
-11. Save and run the workflow.
-12. Verify that the data is stored in the database.
+2. Open Manage Packages.
+3. Search for and install UiPath.WebAPI.Activities.
+4. Install UiPath.Database.Activities.
+5. Open Main.xaml.
+6. Add the HTTP Request activity to the workflow.
+7. Set the request method to GET and enter the Weather API URL.
+8. Store the API response in a String variable.
+9. Add the Deserialize JSON activity to process the response.
+10. Use Assign activities to extract temperature and humidity.
+11. Create the WeatherDB database and WeatherData table in SQL Server.
+12. Add the Connect to Database activity and configure the connection string.
+13. Add the Execute Non Query activity to insert the extracted weather data.
+14. Save and run the workflow.
+15. Verify the inserted weather information using SQL Server.
 
 ## WORKFLOW:
 
 ```text
 Start
   |
-Send HTTP GET Request
+Create API Integration Project
   |
-Receive API Response
+Configure HTTP Request
+  |
+Call Weather API
+  |
+Receive JSON Response
   |
 Deserialize JSON
   |
-Extract Weather Data
+Extract Temperature and Humidity
   |
-Connect to Database
+Connect to SQL Server
   |
-Insert Weather Data
+Insert Data into Database
   |
-Data Saved
+Verify Database Records
   |
 End
 ```
@@ -83,11 +126,27 @@ End
 # OUTPUT SCREENSHOTS:
 
 ## 1. API Integration Workflow
-![API Workflow](Output/api-workflow.png)
 
-## 2. Extracted Data and Database Output
-![API Output](Output/api-output.png)
+<img width="498" height="558" alt="image" src="https://github.com/user-attachments/assets/6a3e43ea-efea-453a-8047-634698cb1845" />
+<img width="433" height="337" alt="image" src="https://github.com/user-attachments/assets/f126f827-3559-4248-9773-8f30fc8c4f46" />
 
-# RESULT:
 
-Thus, weather information was successfully retrieved from a REST API, processed from JSON format and stored in a database using UiPath.
+## 2. Weather API Response
+
+<img width="525" height="572" alt="image" src="https://github.com/user-attachments/assets/171e4f4f-3254-4e1b-96bb-da67027e5366" />
+
+
+## 3. Database Output
+
+<img width="482" height="246" alt="image" src="https://github.com/user-attachments/assets/5aed8e68-e6c9-442d-8408-c8384e588a30" />
+
+
+## SAMPLE OUTPUT:
+
+<img width="347" height="173" alt="image" src="https://github.com/user-attachments/assets/bcf0cf8f-8ff5-4c1e-93ad-2d4db1d7d2bb" />
+
+
+## RESULT:
+
+Thus, the REST API was successfully integrated using UiPath. The JSON response was processed, temperature and humidity were extracted, and the weather information was stored in the SQL Server database.
+
