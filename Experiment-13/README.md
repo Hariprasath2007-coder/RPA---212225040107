@@ -1,6 +1,5 @@
 # EXPERIMENT 13 : INVOICE PROCESSING AUTOMATION USING OCR
-## NAME : Hari Prasath E
-## REG NO : 212225040107
+
 
 ## AIM:
 
@@ -85,10 +84,16 @@ End
 # OUTPUT SCREENSHOTS:
 
 ## 1. Invoice Processing Workflow
-![Invoice Workflow](Output/invoice-workflow.png)
+
+<img width="355" height="487" alt="image" src="https://github.com/user-attachments/assets/7fe99655-3670-4f61-a85d-66cdaeaf7c72" />
+
+
+<img width="193" height="186" alt="image" src="https://github.com/user-attachments/assets/be6ef2fd-1669-42c7-9bed-d3c43e9a18f7" />
+
 
 ## 2. Extracted Invoice Details in Excel
-![Invoice Excel Output](Output/invoice-excel-output.png)
+<img width="681" height="471" alt="image" src="https://github.com/user-attachments/assets/ce464684-97f2-4eb3-86b7-f8985953dcfd" />
+
 
 # RESULT:
 
